@@ -1,0 +1,6 @@
+{
+  "name": "Barno Haya - Tailoring Studio",
+  "description": "Bento grid portfolio and order booking website for Barno Haya tailoring and sewing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  
+  --color-terracotta-50: #FBF4F1;
+  --color-terracotta-100: #F7E7E2;
+  --color-terracotta-500: #C05638;
+  --color-terracotta-600: #A8472B;
+  --color-terracotta-700: #88361E;
+
+  --color-emerald-deep: #1A3B31;
+  --color-linen-50: #FAF8F5;
+  --color-linen-100: #F3EFEA;
+  --color-linen-200: #E7E0D6;
+  --color-linen-800: #2C2926;
+  --color-linen-900: #1C1B1A;
+}
+
+@keyframes dashDraw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+.animate-float {
+  animation: floatSlow 8s ease-in-out infinite;
+}
+
+/* Custom scrollbar for bento cards and lightbox */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3EFEA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C05638;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8472B;
+}
+
